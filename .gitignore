@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+.virtual_documents/
+*.csv
+*.xlsx
+*.zip
+data/
+__pycache__/
+
